@@ -23,10 +23,13 @@ export function Hero() {
 Colombo · Ella · South Coast · Arugam Bay
         </div>
 
-        <h1 className="text-4xl md:text-6xl font-bold text-ocean-950 leading-tight mb-5">
-          Premier Childcare for{' '}
-          <span className="text-ocean-600">Traveling Families</span>
+        <h1 className="text-4xl md:text-6xl font-bold text-ocean-950 leading-tight mb-2">
+          Nanny &amp; Babysitter in{' '}
+          <span className="text-ocean-600 whitespace-nowrap">Sri Lanka</span>
         </h1>
+        <p className="text-base md:text-2xl font-medium text-ocean-800 mb-5">
+          Premier childcare for traveling families
+        </p>
 
         {/* Trust bar — social proof above the fold. 5.0 = true average of our
             Google reviews; flags are countries of families we've served. */}
