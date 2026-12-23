@@ -51,6 +51,23 @@ export const TOWNS: Town[] = [
     ctaText: 'Message us on WhatsApp — we’re in Unawatuna',
   },
   {
+    slug: 'nanny-ahangama',
+    name: 'Ahangama',
+    region: 'South Coast',
+    metaTitle: 'Nanny & Babysitter in Ahangama, Sri Lanka — Surf & Villa Childcare',
+    metaDescription:
+      'English-speaking nanny service in Ahangama. In-villa and in-hotel childcare for surf sessions, longer stays and dinners out. Book on WhatsApp.',
+    h1: 'Nanny & Babysitter in Ahangama, Sri Lanka',
+    paragraphs: [
+      'Ahangama is where families come for a few days and end up staying for weeks. Mornings start with surf at Kabalana, afternoons drift by the pool, and there’s always one more café to try.',
+      'It’s a lovely rhythm. It’s even better when you both get to enjoy it.',
+      'Our nanny comes straight to your villa, hotel or surf stay in Ahangama. Book a morning so you can paddle out together, a few hours to catch up on work, or an evening for a slow dinner while bedtime happens on schedule.',
+      'Staying a while? Ask us about having a nanny on several days of your trip. We share her details before the first session, she speaks fluent English and follows your routines, and you can ask for a video check-in anytime.',
+      'Two surfboards. One happy little one back at the villa.',
+    ],
+    ctaText: 'Message us on WhatsApp — we’re in Ahangama',
+  },
+  {
     slug: 'nanny-weligama',
     name: 'Weligama',
     region: 'South Coast',
