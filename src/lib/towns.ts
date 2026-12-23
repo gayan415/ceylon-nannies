@@ -2,6 +2,8 @@
 // template renders them all. South-coast towns use approved verbatim copy;
 // newer city pages (Colombo, Negombo, Ella, Hambantota, Arugam Bay) use on-brand drafted copy.
 
+import { whatsappUrl } from './whatsapp'
+
 export type Town = {
   slug: string // e.g. 'nanny-galle' → /nanny-galle
   name: string // e.g. 'Galle'
@@ -221,8 +223,14 @@ export const TOWNS: Town[] = [
   },
 ]
 
-// Prefilled per-town WhatsApp link (spec-defined message).
+// Prefilled per-town WhatsApp link: the town sentence, then the booking basics.
 export function townWhatsAppUrl(townName: string): string {
-  const text = `Hi! I'm staying near ${townName} and I'm looking for childcare during our trip.`
-  return `https://wa.me/14034044643?text=${encodeURIComponent(text)}`
+  return whatsappUrl(
+    [
+      `Hi! I'm staying near ${townName} and I'm looking for childcare during our trip.`,
+      '• Dates:',
+      "• Children's ages:",
+      '• Hours needed:',
+    ].join('\n'),
+  )
 }

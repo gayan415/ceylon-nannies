@@ -1,4 +1,5 @@
 import { WhatsAppIcon } from './icons'
+import { BOOKING_WHATSAPP_URL } from '@/lib/whatsapp'
 
 export function Hero() {
   return (
@@ -54,7 +55,7 @@ Colombo · Ella · South Coast · Arugam Bay
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
           <a
             data-cta="hero"
-            href="https://wa.me/14034044643?text=Hi%20Ceylon%20Nannies!%20I%27d%20like%20to%20book%20a%20session."
+            href={BOOKING_WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full text-lg font-semibold transition-all hover:scale-105 shadow-lg shadow-green-500/25"
