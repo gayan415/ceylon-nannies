@@ -74,6 +74,8 @@ export function FAQ() {
             <div key={i} className="border border-ocean-100 rounded-xl overflow-hidden">
               <button
                 onClick={() => setOpen(open === i ? null : i)}
+                aria-expanded={open === i}
+                aria-controls={`faq-answer-${i}`}
                 className="w-full flex items-center justify-between p-5 text-left hover:bg-ocean-50 transition-colors"
               >
                 <span className="font-medium text-ocean-900 pr-4">{faq.q}</span>
@@ -87,11 +89,15 @@ export function FAQ() {
                   <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
                 </svg>
               </button>
-              {open === i && (
-                <div className="px-5 pb-5 text-ocean-600 leading-relaxed">
-                  {faq.a}
-                </div>
-              )}
+              {/* Always rendered (so search engines and AI tools can read every
+                  answer); closed answers are hidden, not removed. */}
+              <div
+                id={`faq-answer-${i}`}
+                hidden={open !== i}
+                className="px-5 pb-5 text-ocean-600 leading-relaxed"
+              >
+                {faq.a}
+              </div>
             </div>
           ))}
         </div>
