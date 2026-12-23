@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { WhatsAppIcon } from './icons'
 import { Logo } from './logo'
 import { HIRING_OPEN, HIRING_SEASON } from '@/lib/hiring'
+import { BOOKING_WHATSAPP_URL } from '@/lib/whatsapp'
 
 const NAV_LINKS = [
   { href: '#how-it-works', label: 'How It Works' },
@@ -50,7 +51,7 @@ export function Header() {
         <div className="flex items-center gap-2">
           <a
             data-cta="header"
-            href="https://wa.me/14034044643?text=Hi%20Ceylon%20Nannies!%20I%27d%20like%20to%20know%20more%20about%20your%20service."
+            href={BOOKING_WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full text-sm font-medium transition-colors"

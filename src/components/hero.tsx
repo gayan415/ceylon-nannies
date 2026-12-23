@@ -1,4 +1,5 @@
 import { WhatsAppIcon } from './icons'
+import { BOOKING_WHATSAPP_URL } from '@/lib/whatsapp'
 
 export function Hero() {
   return (
@@ -23,10 +24,13 @@ export function Hero() {
 Colombo · Ella · South Coast · Arugam Bay
         </div>
 
-        <h1 className="text-4xl md:text-6xl font-bold text-ocean-950 leading-tight mb-5">
-          Premier Childcare for{' '}
-          <span className="text-ocean-600">Traveling Families</span>
+        <h1 className="text-4xl md:text-6xl font-bold text-ocean-950 leading-tight mb-2">
+          Nanny &amp; Babysitter in{' '}
+          <span className="text-ocean-600 whitespace-nowrap">Sri Lanka</span>
         </h1>
+        <p className="text-base md:text-2xl font-medium text-ocean-800 mb-5">
+          Premier childcare for traveling families
+        </p>
 
         {/* Trust bar — social proof above the fold. 5.0 = true average of our
             Google reviews; flags are countries of families we've served. */}
@@ -51,7 +55,7 @@ Colombo · Ella · South Coast · Arugam Bay
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
           <a
             data-cta="hero"
-            href="https://wa.me/14034044643?text=Hi%20Ceylon%20Nannies!%20I%27d%20like%20to%20book%20a%20session."
+            href={BOOKING_WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full text-lg font-semibold transition-all hover:scale-105 shadow-lg shadow-green-500/25"

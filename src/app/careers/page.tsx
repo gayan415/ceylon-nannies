@@ -4,14 +4,25 @@ import { Logo } from '@/components/logo'
 import { Footer } from '@/components/footer'
 import { CopyEmail } from '@/components/copy-email'
 import { HIRING_OPEN, HIRING_SEASON } from '@/lib/hiring'
+import { SITE_URL, OPEN_GRAPH_DEFAULTS } from '@/lib/site'
+
+const CAREERS_TITLE = HIRING_OPEN
+  ? 'We\'re Hiring Childcare Professionals — Ceylon Nannies'
+  : 'Join Our Team — Ceylon Nannies'
+const CAREERS_DESCRIPTION = HIRING_OPEN
+  ? 'Ceylon Nannies is hiring caring, English-speaking childcare professionals across Sri Lanka\'s west coast, hill country, south coast, and east coast. A warm, family-run premier service for travelling families.'
+  : 'Ceylon Nannies is a warm, family-run premier childcare service for travelling families in Sri Lanka. Join our waitlist of caring childcare professionals — we\'ll reach out when a spot opens near you.'
 
 export const metadata: Metadata = {
-  title: HIRING_OPEN
-    ? 'We\'re Hiring Childcare Professionals — Ceylon Nannies'
-    : 'Join Our Team — Ceylon Nannies',
-  description: HIRING_OPEN
-    ? 'Ceylon Nannies is hiring caring, English-speaking childcare professionals across Sri Lanka\'s west coast, hill country, south coast, and east coast. A warm, family-run premier service for travelling families.'
-    : 'Ceylon Nannies is a warm, family-run premier childcare service for travelling families in Sri Lanka. Join our waitlist of caring childcare professionals — we\'ll reach out when a spot opens near you.',
+  title: CAREERS_TITLE,
+  description: CAREERS_DESCRIPTION,
+  alternates: { canonical: `${SITE_URL}/careers` },
+  openGraph: {
+    ...OPEN_GRAPH_DEFAULTS,
+    title: CAREERS_TITLE,
+    description: CAREERS_DESCRIPTION,
+    url: `${SITE_URL}/careers`,
+  },
 }
 
 const HIRING_REGIONS = [

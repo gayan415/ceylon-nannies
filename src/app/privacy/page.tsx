@@ -2,10 +2,21 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Logo } from '@/components/logo'
 import { Footer } from '@/components/footer'
+import { SITE_URL, OPEN_GRAPH_DEFAULTS } from '@/lib/site'
+
+const PRIVACY_TITLE = 'Privacy Policy — Ceylon Nannies'
+const PRIVACY_DESCRIPTION = 'How Ceylon Nannies collects, uses, and protects your personal information and your family\'s details.'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy — Ceylon Nannies',
-  description: 'How Ceylon Nannies collects, uses, and protects your personal information and your family\'s details.',
+  title: PRIVACY_TITLE,
+  description: PRIVACY_DESCRIPTION,
+  alternates: { canonical: `${SITE_URL}/privacy` },
+  openGraph: {
+    ...OPEN_GRAPH_DEFAULTS,
+    title: PRIVACY_TITLE,
+    description: PRIVACY_DESCRIPTION,
+    url: `${SITE_URL}/privacy`,
+  },
 }
 
 export default function PrivacyPage() {
