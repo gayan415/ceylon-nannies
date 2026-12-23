@@ -8,6 +8,7 @@ import { WhatsAppButton } from './whatsapp-button'
 import { TOWNS, townWhatsAppUrl, type Town } from '@/lib/towns'
 import { GOOGLE_MAPS_URL } from '@/lib/reviews'
 import { ReviewCarousel } from './review-carousel'
+import { SITE_URL } from '@/lib/site'
 
 export function TownPage({ town }: { town: Town }) {
   const waUrl = townWhatsAppUrl(town.name)
@@ -20,7 +21,7 @@ export function TownPage({ town }: { town: Town }) {
     '@type': 'ChildCare',
     name: `Ceylon Nannies — ${town.name}`,
     description: town.metaDescription,
-    url: `https://www.ceylonnannies.com/${town.slug}`,
+    url: `${SITE_URL}/${town.slug}`,
     telephone: '+14034044643',
     areaServed: { '@type': 'City', name: `${town.name}, Sri Lanka` },
     availableLanguage: 'English',

@@ -1,3 +1,5 @@
+import { SITE_URL } from '@/lib/site'
+
 // JSON-LD structured data is static and trusted — no user input.
 export function StructuredData() {
   const jsonLd = {
@@ -5,7 +7,7 @@ export function StructuredData() {
     '@type': 'LocalBusiness',
     name: 'Ceylon Nannies',
     description: 'Premier English-speaking nanny and babysitter service across Sri Lanka — Colombo, Galle, the south coast, Ella, and Arugam Bay. In-hotel and in-villa childcare for traveling families. Video check-ins on request.',
-    url: 'https://ceylonnannies.com',
+    url: SITE_URL,
     telephone: '+14034044643',
     email: 'ceylonnannies@gmail.com',
     areaServed: [
